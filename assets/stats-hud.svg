@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 215" width="900" height="215" role="img" aria-label="Evan Tan — Engineering Telemetry HUD">
+  <defs>
+    <linearGradient id="hudBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d14" />
+      <stop offset="100%" stop-color="#0f1724" />
+    </linearGradient>
+    <linearGradient id="barLime" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#a3e635" />
+      <stop offset="100%" stop-color="#d8ff42" />
+    </linearGradient>
+    <linearGradient id="barCyan" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" />
+      <stop offset="100%" stop-color="#00f2fe" />
+    </linearGradient>
+  </defs>
+
+  <rect x="4" y="4" width="892" height="207" rx="12" fill="url(#hudBg)" stroke="#233248" stroke-width="1.3" />
+
+  <!-- Left Panel: Skill & Focus Tracks -->
+  <text x="26" y="30" fill="#00f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">SYSTEM LOADOUT // FOCUS TRACKS</text>
+  <line x1="26" y1="40" x2="575" y2="40" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Track 1 -->
+  <text x="26" y="64" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">APPLIED ML &amp; NLP</text>
+  <text x="210" y="64" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">XGBoost · DistilBERT · PyTorch · OCR · RAG</text>
+  <rect x="26" y="72" width="548" height="8" rx="4" fill="#172233" />
+  <rect x="26" y="72" width="504" height="8" rx="4" fill="url(#barLime)" />
+
+  <!-- Track 2 -->
+  <text x="26" y="104" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">FULL-STACK &amp; SYSTEMS</text>
+  <text x="210" y="104" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">TypeScript · React · Next.js · FastAPI · Docker</text>
+  <rect x="26" y="112" width="548" height="8" rx="4" fill="#172233" />
+  <rect x="26" y="112" width="492" height="8" rx="4" fill="url(#barCyan)" />
+
+  <!-- Track 3 -->
+  <text x="26" y="144" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">DATA &amp; AI PLATFORMS</text>
+  <text x="210" y="144" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">Palantir Foundry · PySpark · Dataverse · CI/CD</text>
+  <rect x="26" y="152" width="548" height="8" rx="4" fill="#172233" />
+  <rect x="26" y="152" width="465" height="8" rx="4" fill="url(#barLime)" />
+
+  <!-- Track 4 -->
+  <text x="26" y="184" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="700">EMBEDDED &amp; ROBOTICS</text>
+  <text x="210" y="184" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">ESP32 · FreeRTOS · LiDAR · Q-Learning</text>
+  <rect x="26" y="192" width="548" height="8" rx="4" fill="#172233" />
+  <rect x="26" y="192" width="420" height="8" rx="4" fill="url(#barCyan)" />
+
+  <!-- Right Panel: Verified Telemetry -->
+  <rect x="602" y="20" width="272" height="175" rx="8" fill="#0d1522" stroke="#24364e" stroke-width="1" />
+  <text x="618" y="42" fill="#d8ff42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.2">FIELD TELEMETRY</text>
+  <line x1="618" y1="52" x2="858" y2="52" stroke="#1e293b" stroke-width="1" />
+
+  <text x="618" y="78" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="800">1,600+</text>
+  <text x="694" y="78" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">records protected</text>
+
+  <text x="618" y="109" fill="#00f2fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="800">174</text>
+  <text x="694" y="109" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">geospatial polygons</text>
+
+  <text x="618" y="140" fill="#d8ff42" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="800">100+</text>
+  <text x="694" y="140" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">RSAF personnel served</text>
+
+  <text x="618" y="171" fill="#ffb020" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="800">NUS '30</text>
+  <text x="694" y="171" fill="#cbd5e1" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="12">CS + Finance (Double)</text>
+</svg>
