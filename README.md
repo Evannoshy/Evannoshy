@@ -16,7 +16,7 @@ A coding-education web app built with Next.js and TypeScript. It includes intera
 
 ### [QuestionSorter](https://github.com/Evannoshy/QuestionSorter)
 
-An exam-paper processing prototype using OCR to find question boundaries and a local vision-language model to sort question crops by topic. Built with FastAPI, OpenCV, Tesseract, and PyTorch.
+An exam-paper processing prototype using OCR to find question boundaries and a local vision-language model to sort question crops by topic. Built with FastAPI, OpenCV, Tesseract, and PyTorch. The [OCR and cropping evaluation](https://github.com/Evannoshy/QuestionSorter/tree/main/docs/evaluation) includes measured results and examples of layouts it still gets wrong.
 
 ### [Maze-solving robot](https://github.com/Evannoshy/maze-solving-robot)
 
